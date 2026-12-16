@@ -6,7 +6,18 @@
     <description>Recent content on Razvan-Marian AVRAMESCU</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Sep 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.avramescu.net/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://www.avramescu.net/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Beyond Features: My Backend Engineering Work at Onapsis</title>
+      <link>https://www.avramescu.net/beyond-features-my-backend-engineering-work-at-onapsis/</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.avramescu.net/beyond-features-my-backend-engineering-work-at-onapsis/</guid>
+      <description>Software engineering is not only about adding features. Much of the work happens behind the scenes: understanding existing behavior, finding expensive operations, clarifying what an API field means and making improvements without breaking what already works.
+At Onapsis, I contribute to backend development and improvements in important areas of the codebase. My work involves both delivering functionality and examining how reliably and efficiently that functionality behaves.
+Starting With the Problem Before changing code, I try to answer a few questions:</description>
+    </item>
+    
     <item>
       <title>Building a Local Smart Home Hub: Unifying HRV, Zigbee Sensors and Air Quality</title>
       <link>https://www.avramescu.net/building-a-local-smart-home-hub-unifying-hrv-zigbee-sensors-and-air-quality/</link>

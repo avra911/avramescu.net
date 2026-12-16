@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://www.avramescu.net/tags/backend/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/beyond-features-my-backend-engineering-work-at-onapsis/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/tags/graphql/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/tags/performance/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/post/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/tags/software-engineering/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://www.avramescu.net/tags/</loc>
+    <lastmod>2026-12-16T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://www.avramescu.net/tags/air-quality/</loc>
     <lastmod>2026-09-06T00:00:00+00:00</lastmod>
   </url><url>
@@ -26,22 +50,13 @@
     <loc>https://www.avramescu.net/categories/iot/</loc>
     <lastmod>2026-09-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://www.avramescu.net/post/</loc>
-    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://www.avramescu.net/categories/python/</loc>
-    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.avramescu.net/</loc>
     <lastmod>2026-09-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.avramescu.net/categories/react-native/</loc>
     <lastmod>2026-09-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.avramescu.net/categories/smart-home/</loc>
-    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.avramescu.net/tags/</loc>
     <lastmod>2026-09-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.avramescu.net/tags/tuya/</loc>
@@ -183,9 +198,6 @@
     <lastmod>2025-09-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.avramescu.net/categories/reflections/</loc>
-    <lastmod>2025-09-05T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://www.avramescu.net/tags/software-engineering/</loc>
     <lastmod>2025-09-05T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://www.avramescu.net/three-months-in-passing-the-probation-period-at-onapsis/</loc>
